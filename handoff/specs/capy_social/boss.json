@@ -1,0 +1,96 @@
+{
+ "speakers": {
+  "A": {
+   "voice": "Fenrir",
+   "style": "young Mexican male gaming streamer playing live with friends, spontaneous, loud, genuinely excited, talking fast",
+   "color": "FFFFFF"
+  },
+  "B": {
+   "voice": "Puck",
+   "style": "young Mexican male streamer playing live, goofy, laughing, hyped, talking fast",
+   "color": "8FE6FF"
+  },
+  "C": {
+   "voice": "Kore",
+   "style": "young Mexican female streamer playing live, energetic, screaming and laughing, talking fast",
+   "color": "FF9AD2"
+  }
+ },
+ "gap": 0.1,
+ "lines": [
+  {
+   "at": 0.1,
+   "who": "A",
+   "text": "¡Voy volando, voy volando!",
+   "mood": "yelling, excited"
+  },
+  {
+   "at": 1.3,
+   "who": "C",
+   "text": "¿Qué es eso?",
+   "mood": "screaming in shock"
+  },
+  {
+   "at": 2.3,
+   "who": "B",
+   "text": "¡Un payaso gigante, corre!",
+   "mood": "panicking"
+  },
+  {
+   "at": 3.7,
+   "who": "A",
+   "text": "¡Ay no, ay no, rayos!",
+   "mood": "panicking"
+  },
+  {
+   "at": 5.1,
+   "who": "C",
+   "text": "¡Esquívalo!",
+   "mood": "yelling"
+  },
+  {
+   "at": 6.4,
+   "who": "B",
+   "text": "¡Está todo en llamas, wey!",
+   "mood": "freaking out"
+  },
+  {
+   "at": 7.9,
+   "who": "A",
+   "text": "¡Cocodrilo, cocodrilo!",
+   "mood": "screaming"
+  },
+  {
+   "at": 9.0,
+   "who": "C",
+   "text": "¡Vénganse todos, ayúdenme!",
+   "mood": "urgent, shouting"
+  },
+  {
+   "at": 10.8,
+   "who": "B",
+   "text": "¡Ya llegamos, equipo completo!",
+   "mood": "hyped"
+  },
+  {
+   "at": 12.4,
+   "who": "A",
+   "text": "Ok... ahora sí, a darle.",
+   "mood": "calm, confident, then grinning"
+  },
+  {
+   "at": 14.4,
+   "who": "C",
+   "text": "¡Vamos todos!",
+   "mood": "cheering"
+  },
+  {
+   "at": 15.6,
+   "who": "B",
+   "text": "¡Jajaja!",
+   "mood": "laughing",
+   "caption": ""
+  }
+ ],
+ "tempo": 1.25
+}

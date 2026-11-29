@@ -1,0 +1,7 @@
+ClownBoss_GroundHitAbility
+
+We gave the clown boss a new close-range ability—if you get too near, he'll hit you with a double ground slam
+
+ClownBoss_NoseDoubleDamage
+
+We tweaked the clown boss's hitboxes so that hitting his body deals standard damage, while landing a hit on his nose deals double damage.

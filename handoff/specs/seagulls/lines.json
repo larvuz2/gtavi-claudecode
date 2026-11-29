@@ -1,0 +1,42 @@
+[
+ [
+  4.0,
+  7.33,
+  "This week: seagulls! Here's what I've been building."
+ ],
+ [
+  7.58,
+  14.76,
+  "First, the legendary seagull. I set it up in Blueprints so that on the third enemy it hits... it explodes."
+ ],
+ [
+  15.01,
+  17.07,
+  "And... boom! There it is."
+ ],
+ [
+  17.32,
+  23.62,
+  "Next, meteor seagulls. I made a new particle effect, so every impact leaves a mark on the ground."
+ ],
+ [
+  24.7,
+  29.82,
+  "Then the shockwave. A curve controls how fast the ring grows, and how it fades out."
+ ],
+ [
+  31.3,
+  34.87,
+  "Run it in the game, and the ring pushes out right from the capybara."
+ ],
+ [
+  36.7,
+  43.59,
+  "And it all stacks: multiple seagulls can drop at once! So, what should the next seagull do? Tell me in the comments!"
+ ],
+ [
+  44.05,
+  45.06,
+  "Let's gooo!"
+ ]
+]

@@ -1,0 +1,92 @@
+{
+ "speakers": {
+  "A": {
+   "voice": "Fenrir",
+   "style": "young Mexican male gaming streamer playing live with friends, spontaneous, loud, genuinely excited, talking fast",
+   "color": "FFFFFF"
+  },
+  "B": {
+   "voice": "Puck",
+   "style": "young Mexican male streamer playing live, goofy, laughing, hyped, talking fast",
+   "color": "8FE6FF"
+  },
+  "C": {
+   "voice": "Kore",
+   "style": "young Mexican female streamer playing live, energetic, screaming and laughing, talking fast",
+   "color": "FF9AD2"
+  }
+ },
+ "gap": 0.1,
+ "lines": [
+  {
+   "at": 0.1,
+   "who": "A",
+   "text": "¿Qué? ¡Wey, dispara confeti!",
+   "mood": "shocked, laughing"
+  },
+  {
+   "at": 1.5,
+   "who": "C",
+   "text": "¡Jajaja, con una trompeta!",
+   "mood": "laughing hard"
+  },
+  {
+   "at": 3.5,
+   "who": "B",
+   "text": "¡No manches, una bola disco!",
+   "mood": "amazed"
+  },
+  {
+   "at": 5.4,
+   "who": "A",
+   "text": "¡Todos a bailar!",
+   "mood": "hyped, shouting"
+  },
+  {
+   "at": 7.0,
+   "who": "C",
+   "text": "¡Wuuu!",
+   "mood": "cheering",
+   "caption": ""
+  },
+  {
+   "at": 8.3,
+   "who": "B",
+   "text": "Aguanta... ¡una ballesta!",
+   "mood": "surprised"
+  },
+  {
+   "at": 9.6,
+   "who": "A",
+   "text": "¡Aaah, todo explota!",
+   "mood": "screaming excited"
+  },
+  {
+   "at": 11.2,
+   "who": "C",
+   "text": "¡Jajaja!",
+   "mood": "laughing",
+   "caption": ""
+  },
+  {
+   "at": 12.2,
+   "who": "B",
+   "text": "Yo quiero la trompeta.",
+   "mood": "matter-of-fact, then grinning"
+  },
+  {
+   "at": 13.6,
+   "who": "C",
+   "text": "¡No, dámela a mí!",
+   "mood": "playfully yelling"
+  },
+  {
+   "at": 15.0,
+   "who": "A",
+   "text": "¡Jajaja!",
+   "mood": "laughing",
+   "caption": ""
+  }
+ ],
+ "tempo": 1.25
+}

@@ -1,0 +1,38 @@
+{
+ "speakers": {
+  "D": {
+   "voice": "Charon",
+   "style": "calm, friendly indie game developer talking to fellow developers in a devlog video, relaxed, conversational, unhurried, warm",
+   "color": "FFFFFF"
+  }
+ },
+ "gap": 0.45,
+ "tempo": 1.05,
+ "lines": [
+  {
+   "who": "D",
+   "text": "Dev diary time. We reworked how chests open in Capyverse.",
+   "at": 0.4
+  },
+  {
+   "who": "D",
+   "text": "Clear a map, and your reward drops in on a beam of light, so you can spot it from anywhere on the field."
+  },
+  {
+   "who": "D",
+   "text": "Open it, and your options pop out and orbit around you, instead of hiding in a menu."
+  },
+  {
+   "who": "D",
+   "text": "Each chest type gets its own color and effects, so you can read it at a glance."
+  },
+  {
+   "who": "D",
+   "text": "The goal was simple: opening a chest should feel like a reward on its own, not a loading screen."
+  },
+  {
+   "who": "D",
+   "text": "What's the best chest opening you've seen in a game?"
+  }
+ ]
+}

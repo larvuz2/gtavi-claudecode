@@ -1,0 +1,38 @@
+{
+ "speakers": {
+  "D": {
+   "voice": "Charon",
+   "style": "calm, friendly indie game developer talking to fellow developers in a devlog video, relaxed, conversational, unhurried, warm",
+   "color": "FFFFFF"
+  }
+ },
+ "gap": 0.45,
+ "tempo": 1.05,
+ "lines": [
+  {
+   "who": "D",
+   "text": "Quick dev diary from Capyverse. Today: how you pick your next map.",
+   "at": 0.4
+  },
+  {
+   "who": "D",
+   "text": "When you clear a map, you don't get pushed down a fixed path. Three portals spawn instead: objective, elimination, or random."
+  },
+  {
+   "who": "D",
+   "text": "Walk up to one and it tells you what's behind it, including the reward. This elimination map pays out a power-up chest."
+  },
+  {
+   "who": "D",
+   "text": "Boss routes work the same way. Here, the reward is a wearable chest."
+  },
+  {
+   "who": "D",
+   "text": "One thing we learned: show the stakes before the choice. Players commit faster when they can see the trade."
+  },
+  {
+   "who": "D",
+   "text": "So, which one would you take first? Objective, or random?"
+  }
+ ]
+}

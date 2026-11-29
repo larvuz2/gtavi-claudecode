@@ -1,0 +1,84 @@
+{
+ "speakers": {
+  "A": {
+   "voice": "Fenrir",
+   "style": "young Mexican male gaming streamer playing live with friends, spontaneous, loud, genuinely excited, talking fast",
+   "color": "FFFFFF"
+  },
+  "B": {
+   "voice": "Puck",
+   "style": "young Mexican male streamer playing live, goofy, laughing, hyped, talking fast",
+   "color": "8FE6FF"
+  },
+  "C": {
+   "voice": "Kore",
+   "style": "young Mexican female streamer playing live, energetic, screaming and laughing, talking fast",
+   "color": "FF9AD2"
+  }
+ },
+ "gap": 0.1,
+ "lines": [
+  {
+   "at": 0.1,
+   "who": "B",
+   "text": "¡Voy por la chuza!",
+   "mood": "hyped, shouting"
+  },
+  {
+   "at": 1.3,
+   "who": "C",
+   "text": "¡Jajaja, son pinos gigantes!",
+   "mood": "laughing"
+  },
+  {
+   "at": 2.8,
+   "who": "A",
+   "text": "¿Estamos jugando boliche... en el espacio?",
+   "mood": "amazed, laughing"
+  },
+  {
+   "at": 4.6,
+   "who": "C",
+   "text": "¡Esquiva los pinos!",
+   "mood": "yelling"
+  },
+  {
+   "at": 5.4,
+   "who": "B",
+   "text": "¡Ahora dados, wey!",
+   "mood": "confused, excited"
+  },
+  {
+   "at": 7.0,
+   "who": "A",
+   "text": "¿Dónde estamos?",
+   "mood": "confused, laughing"
+  },
+  {
+   "at": 9.3,
+   "who": "C",
+   "text": "¡Pista de baile, a bailar!",
+   "mood": "cheering"
+  },
+  {
+   "at": 10.6,
+   "who": "B",
+   "text": "¡Mira ese jefe!",
+   "mood": "shocked"
+  },
+  {
+   "at": 11.8,
+   "who": "A",
+   "text": "¡Ese payaso otra vez no!",
+   "mood": "screaming"
+  },
+  {
+   "at": 13.0,
+   "who": "C",
+   "text": "¡Aaaah!",
+   "mood": "screaming",
+   "caption": "¡AAAAH!"
+  }
+ ],
+ "tempo": 1.25
+}

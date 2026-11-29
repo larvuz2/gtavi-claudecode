@@ -1,0 +1,89 @@
+{
+ "speakers": {
+  "A": {
+   "voice": "Fenrir",
+   "style": "young Mexican male gaming streamer playing live with friends, spontaneous, loud, genuinely excited, talking fast",
+   "color": "FFFFFF"
+  },
+  "B": {
+   "voice": "Puck",
+   "style": "young Mexican male streamer playing live, goofy, laughing, hyped, talking fast",
+   "color": "8FE6FF"
+  },
+  "C": {
+   "voice": "Kore",
+   "style": "young Mexican female streamer playing live, energetic, screaming and laughing, talking fast",
+   "color": "FF9AD2"
+  }
+ },
+ "gap": 0.1,
+ "lines": [
+  {
+   "at": 0.1,
+   "who": "A",
+   "text": "Wey... ¿mi capibara trae jetpack?",
+   "mood": "amazed, quiet then rising"
+  },
+  {
+   "at": 1.5,
+   "who": "C",
+   "text": "¡Préndelo, préndelo!",
+   "mood": "excited, yelling"
+  },
+  {
+   "at": 2.7,
+   "who": "A",
+   "text": "¡Aaah, voy volando!",
+   "mood": "screaming happily"
+  },
+  {
+   "at": 3.6,
+   "who": "B",
+   "text": "¡Cuidado con los láseres!",
+   "mood": "warning, shouting"
+  },
+  {
+   "at": 5.0,
+   "who": "C",
+   "text": "¡Dale, dale, dale!",
+   "mood": "cheering fast"
+  },
+  {
+   "at": 6.3,
+   "who": "B",
+   "text": "Espera... ¿esa gaviota trae goggles?",
+   "mood": "confused then laughing"
+  },
+  {
+   "at": 8.0,
+   "who": "C",
+   "text": "¡Jajaja, qué cara tiene!",
+   "mood": "laughing hard"
+  },
+  {
+   "at": 9.2,
+   "who": "A",
+   "text": "¡Gaviota, ayúdame!",
+   "mood": "yelling"
+  },
+  {
+   "at": 10.8,
+   "who": "B",
+   "text": "¡Ya viene, ya viene!",
+   "mood": "excited"
+  },
+  {
+   "at": 12.2,
+   "who": "A",
+   "text": "¡Lo logramos!",
+   "mood": "screaming in triumph"
+  },
+  {
+   "at": 13.5,
+   "who": "C",
+   "text": "¡Otra vez, otra vez!",
+   "mood": "excited"
+  }
+ ],
+ "tempo": 1.25
+}
